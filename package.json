@@ -5,7 +5,10 @@
   "scripts": {
     "ios-swift": "slidev ios-swift/slides.md --open",
     "ios-swift:build": "slidev build ios-swift/slides.md --out ../dist/ios-swift --base ${BASE:-/}",
-    "ios-swift:pdf": "slidev export ios-swift/slides.md --output dist/ios-swift.pdf"
+    "ios-swift:pdf": "slidev export ios-swift/slides.md --output dist/ios-swift.pdf",
+    "swift-closures": "slidev swift-closures/slides.md --open",
+    "swift-closures:build": "slidev build swift-closures/slides.md --out ../dist/swift-closures --base ${BASE:-/}",
+    "swift-closures:pdf": "slidev export swift-closures/slides.md --output dist/swift-closures.pdf"
   },
   "devDependencies": {
     "@slidev/cli": "53.1.0",
